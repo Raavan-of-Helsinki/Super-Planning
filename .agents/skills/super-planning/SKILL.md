@@ -1,9 +1,16 @@
 ---
 name: super-planning
-description: "Plan projects, features, tasks, workflows, research, strategies, business processes, and automations with a goal-first interview, confirmed requirements, documented judgment, verification, and feedback. Use whenever the user asks to plan, make a plan, prepare a roadmap, design a workflow, work out an approach, organize a project, or automate a recurring task. Also use before substantial multi-step implementation when planning is requested. Skip trivial direct answers and tasks that do not need planning."
+description: "Use automatically for every request to create, revise, review, or continue a plan, however small, in any domain. Never require the user to mention Superplan, Super Planning, a skill name, or even the word plan. Recognize planning intent such as 'plan my day', 'how should we approach this?', 'what should I do first?', 'break this down into steps', 'fit this into two days', or 'what comes next?' in context. Cover personal and professional plans, schedules, itineraries, study, projects, strategy, roadmaps, workflows, launches, and automation. Apply alongside any relevant specialist skill, including when planning is part of a larger task. Turn goals into ordered actions with clear checks. A passing mention of a plan or a question about a subscription plan alone is not a planning request."
 ---
 
 # Super Planning
+
+## Match the response to the task
+
+- Apply the workflow without requiring a special command or announcing the skill.
+- For a simple request, give the shortest useful sequence, schedule, or checklist. Include the goal and a way to check success where helpful. Omit irrelevant sections.
+- For follow-ups, keep confirmed goals and constraints, apply the change, and check its effect on dependent steps. Avoid repeating the interview or the whole plan unless needed.
+- Ask only about missing details that materially affect the plan. If the request is clear, provide the plan immediately.
 
 ## Repository reference
 
@@ -18,13 +25,13 @@ When planning, use the installed workflow below. Where available, consult the us
 
 ## 2. Confirm the understanding
 
-- Restate the goal, current or proposed process, constraints, success criteria, and important assumptions in simple language.
+- For substantial work, restate the goal, process, key constraints, success criteria, and any important assumptions in plain language.
 - Invite correction and incorporate feedback. Obtain confirmation before executing a substantial plan or setting up an automation, unless the user has already explicitly confirmed the relevant scope and approach.
 - If the user requests a plan only, deliver the plan without implementing it.
 
 ## 3. Understand the real work
 
-Invite the user to describe how the task is currently performed in their own words, including informal or spoken instructions, if this is not already documented. Extract only what is relevant:
+When an existing workflow matters and is unclear, invite the user to describe it in their own words. Accept informal notes or spoken instructions. Extract the relevant details.
 
 - Inputs and information sources.
 - Steps, tools, applications, owners, dependencies, and handoffs.
@@ -36,14 +43,15 @@ For a new project with no existing workflow, establish the proposed process inst
 
 ## 4. Capture judgment and design the plan
 
-- Ask how the user makes consequential decisions, handles exceptions, selects sources, verifies work, and decides when human help is needed.
+- For consequential decisions, use known criteria and clarify any missing rules for exceptions, verification, or human approval.
 - Use real examples of both successful and failed outcomes when relevant; record decision criteria, acceptance rules, and escalation conditions.
 - Build the simplest plan that achieves the confirmed goal. Put steps in dependency order. Include the deliverable, responsible person or agent where known, prerequisites, verification, and approval points.
 - Identify material risks, unresolved questions, and assumptions. Do not invent durations, costs, baselines, or deadlines. Mark unknowns explicitly. Prefer a concise table when useful.
 
 ## 5. Verify outcomes and learn from feedback
 
-- Define checks before execution and test the finished work against the original success criteria, not just whether all steps ran.
+- Check that the plan fits the available time, resources, and constraints. If they conflict, flag the conflict and ask which constraint can change.
+- Define checks before execution. When execution is requested, test the finished work against the original success criteria.
 - Identify the legitimate source of results or feedback, such as acceptance tests, review notes, user responses, metrics, or logs.
 - Compare actual results with the goal; flag mismatches, explain defects, and propose specific improvements. Do not silently change objectives or success criteria.
 - Incorporate approved improvements into the plan. Distinguish observed results from expected results.
